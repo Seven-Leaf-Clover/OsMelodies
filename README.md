@@ -2,9 +2,12 @@
 
 A set of three renditions for Balatro's main theme for all of you to enjoy!
 
-Please give a quick listen to the songs in the video below.
+Please check out the mod's options page to configure which song you want and also a couple of key binds for ease of listening!
 
 ## Music Showcase
+
+You can get a quick taste of the songs in the video below.
+
 [<img src="https://github.com/ohpahn/Misc-Media-Files/blob/main/media-files/images/opandoras-box-showcase-musicoptions-thumbnail.png" alt="Custom Music Showcase" width="773" height="435">](https://youtu.be/zxLk3OHulwA)
 
 ## **About the author :^)**
