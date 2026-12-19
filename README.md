@@ -2,7 +2,7 @@
 
 A set of three renditions for Balatro's main theme for all of you to enjoy!
 
-Please give a listen to the songs in the video below.
+Please give a quick listen to the songs in the video below.
 
 ## Music Showcase
 [<img src="https://github.com/ohpahn/Misc-Media-Files/blob/main/media-files/images/opandoras-box-showcase-musicoptions-thumbnail.png" alt="Custom Music Showcase" width="773" height="435">](https://youtu.be/zxLk3OHulwA)
