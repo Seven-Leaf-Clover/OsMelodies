@@ -7,7 +7,7 @@ Please give a quick listen to the songs in the video below.
 ## Music Showcase
 [<img src="https://github.com/ohpahn/Misc-Media-Files/blob/main/media-files/images/opandoras-box-showcase-musicoptions-thumbnail.png" alt="Custom Music Showcase" width="773" height="435">](https://youtu.be/zxLk3OHulwA)
 
-## **about Opan :^)**
+## **About the author :^)**
 Hi! My name's opan! A musician based in Indonesia.  
 
 Every song you'll see in the mod I made myself.
