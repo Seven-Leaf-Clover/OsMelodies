@@ -1,0 +1,25 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+#completely referenced/STOLE/borrowed this from Handy
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = '''function love.keypressed(key)'''
+position = "after"
+payload = '''
+if OMelodies.controller.process_bind(key) then return end
+'''
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "main.lua"
+pattern = '''function love.keyreleased(key)'''
+position = "after"
+payload = '''
+if OMelodies.controller.process_bind(key) then return end
+'''
+match_indent = true

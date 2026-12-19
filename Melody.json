@@ -1,0 +1,16 @@
+{
+	"id": "OMelodies",
+	"name": "Opan's Melodies",
+	"display_name": "Opan's Melodies",
+	"author": ["opan, Clover"],
+	"description": "A set of melodies for Balatro",
+	"prefix": "oml",
+	"main_file": "main.lua",
+	"priority": 1,
+	"badge_colour": "f5b97d",
+	"badge_text_colour": "FFFFFF",
+	"version": "1.0",
+	"dependencies": [
+
+	        ],
+}
